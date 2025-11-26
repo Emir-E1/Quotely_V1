@@ -1,0 +1,157 @@
+/* About.module.css */
+
+.container {
+  min-height: 100vh;
+  background-color: var(--bg-secondary, #F5F5F7);
+}
+
+.content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text-primary, #1D1D1F);
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #34C759 0%, #30D158 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--text-secondary, #6E6E73);
+  margin: 0;
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.section {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(52, 199, 89, 0.1);
+  border: 1px solid rgba(52, 199, 89, 0.1);
+}
+
+.sectionTitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-primary, #1D1D1F);
+  margin: 0 0 1rem 0;
+}
+
+.text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-secondary, #6E6E73);
+  margin: 0;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--bg-secondary, #F5F5F7);
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.featureItem:hover {
+  background: rgba(52, 199, 89, 0.05);
+  transform: translateX(4px);
+}
+
+.featureIcon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.featureItem strong {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--text-primary, #1D1D1F);
+  margin-bottom: 0.25rem;
+}
+
+.featureItem p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary, #6E6E73);
+  line-height: 1.6;
+}
+
+.techGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.techCard {
+  padding: 1.5rem;
+  background: var(--bg-secondary, #F5F5F7);
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.techCard:hover {
+  background: rgba(52, 199, 89, 0.1);
+  transform: translateY(-2px);
+}
+
+.techCard strong {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--text-primary, #1D1D1F);
+  margin-bottom: 0.5rem;
+}
+
+.techCard p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary, #6E6E73);
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .section {
+    padding: 1.5rem;
+  }
+
+  .techGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+

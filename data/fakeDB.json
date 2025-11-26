@@ -1,0 +1,154 @@
+{
+  "quotes": [
+    {
+      "id": 1,
+      "category": "motivation",
+      "text": "Success is the sum of small efforts repeated day in and day out."
+    },
+    {
+      "id": 2,
+      "category": "wisdom",
+      "text": "The only way to do great work is to love what you do."
+    },
+    {
+      "id": 3,
+      "category": "life",
+      "text": "Life is what happens to you while you're busy making other plans."
+    },
+    {
+      "id": 4,
+      "category": "motivation",
+      "text": "Don't watch the clock; do what it does. Keep going."
+    },
+    {
+      "id": 5,
+      "category": "wisdom",
+      "text": "The future belongs to those who believe in the beauty of their dreams."
+    },
+    {
+      "id": 6,
+      "category": "success",
+      "text": "Success is not final, failure is not fatal: it is the courage to continue that counts."
+    },
+    {
+      "id": 7,
+      "category": "life",
+      "text": "In the end, we will remember not the words of our enemies, but the silence of our friends."
+    },
+    {
+      "id": 8,
+      "category": "motivation",
+      "text": "The only person you are destined to become is the person you decide to be."
+    },
+    {
+      "id": 9,
+      "category": "wisdom",
+      "text": "It is during our darkest moments that we must focus to see the light."
+    },
+    {
+      "id": 10,
+      "category": "success",
+      "text": "The way to get started is to quit talking and begin doing."
+    },
+    {
+      "id": 11,
+      "category": "life",
+      "text": "Life is 10% what happens to you and 90% how you react to it."
+    },
+    {
+      "id": 12,
+      "category": "motivation",
+      "text": "Believe you can and you're halfway there."
+    },
+    {
+      "id": 13,
+      "category": "wisdom",
+      "text": "The best time to plant a tree was 20 years ago. The second best time is now."
+    },
+    {
+      "id": 14,
+      "category": "success",
+      "text": "Innovation distinguishes between a leader and a follower."
+    },
+    {
+      "id": 15,
+      "category": "life",
+      "text": "The purpose of our lives is to be happy."
+    },
+    {
+      "id": 16,
+      "category": "motivation",
+      "text": "You miss 100% of the shots you don't take."
+    },
+    {
+      "id": 17,
+      "category": "wisdom",
+      "text": "The two most important days in your life are the day you are born and the day you find out why."
+    },
+    {
+      "id": 18,
+      "category": "success",
+      "text": "Don't be afraid to give up the good to go for the great."
+    },
+    {
+      "id": 19,
+      "category": "life",
+      "text": "If you want to lift yourself up, lift up someone else."
+    },
+    {
+      "id": 20,
+      "category": "motivation",
+      "text": "I can't change the direction of the wind, but I can adjust my sails to always reach my destination."
+    },
+    {
+      "id": 21,
+      "category": "wisdom",
+      "text": "The only limit to our realization of tomorrow will be our doubts of today."
+    },
+    {
+      "id": 22,
+      "category": "success",
+      "text": "The greatest glory in living lies not in never falling, but in rising every time we fall."
+    },
+    {
+      "id": 23,
+      "category": "life",
+      "text": "If life were predictable it would cease to be life, and be without flavor."
+    },
+    {
+      "id": 24,
+      "category": "motivation",
+      "text": "The only impossible journey is the one you never begin."
+    },
+    {
+      "id": 25,
+      "category": "wisdom",
+      "text": "In the middle of difficulty lies opportunity."
+    },
+    {
+      "id": 26,
+      "category": "success",
+      "text": "It's not whether you get knocked down, it's whether you get up."
+    },
+    {
+      "id": 27,
+      "category": "life",
+      "text": "The greatest wealth is to live content with little."
+    },
+    {
+      "id": 28,
+      "category": "motivation",
+      "text": "You must be the change you wish to see in the world."
+    },
+    {
+      "id": 29,
+      "category": "wisdom",
+      "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us."
+    },
+    {
+      "id": 30,
+      "category": "success",
+      "text": "The secret of getting ahead is getting started."
+    }
+  ]
+}

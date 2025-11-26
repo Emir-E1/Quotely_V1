@@ -1,0 +1,78 @@
+/* variables.css - Variables CSS globales - Thème iOS/Apple Vert */
+
+:root {
+  /* Couleurs principales - Style iOS Vert */
+  --color-primary: #34C759;
+  --color-primary-dark: #30D158;
+  --color-primary-light: #5AC8FA;
+  --color-secondary: #28A745;
+  --color-accent: #32D74B;
+
+  /* Couleurs de texte */
+  --text-primary: #1D1D1F;
+  --text-secondary: #6E6E73;
+  --text-light: #86868B;
+  --text-white: #FFFFFF;
+
+  /* Couleurs de fond - Style iOS */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F5F5F7;
+  --bg-tertiary: #FBFBFD;
+  --bg-dark: #1D1D1F;
+  --bg-gradient: linear-gradient(135deg, #34C759 0%, #30D158 100%);
+  --bg-gradient-light: linear-gradient(135deg, #5AC8FA 0%, #34C759 100%);
+
+  /* Espacements */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+
+  /* Bordures */
+  --border-radius-sm: 6px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --border-radius-xl: 16px;
+  --border-radius-full: 9999px;
+
+  /* Ombres - Style iOS */
+  --shadow-sm: 0 2px 4px rgba(52, 199, 89, 0.08);
+  --shadow-md: 0 4px 8px rgba(52, 199, 89, 0.12);
+  --shadow-lg: 0 10px 30px rgba(52, 199, 89, 0.15);
+  --shadow-xl: 0 15px 40px rgba(52, 199, 89, 0.2);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* Typographie */
+  --font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+
+  /* Breakpoints (pour référence JS) */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+}
+
+/* Mode sombre (optionnel) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-primary: rgba(255, 255, 255, 0.87);
+    --text-secondary: rgba(255, 255, 255, 0.6);
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #242424;
+  }
+}
+
